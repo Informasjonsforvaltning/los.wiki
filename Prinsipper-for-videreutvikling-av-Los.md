@@ -8,7 +8,9 @@ Kategoriene (nivå 1 og 2) skal være allmenne nok til at de ikke ekskludere del
 ## Bruk spesifikke emneord - eller ikke
 Selv om emneord kan defineres som delmengder av flere underkategorier, så er hovudregelen at du bør være spesifikk når nye emneord legges til. Eksempel: Et emneord som *Tilsyn* er relevant for en rekke kategorier (for eksempel *Barnehage*, *Skole*, *Landbruk*, *Arbeidsliv*. Du må her velge mellom 1) å opprette et spesifikt emneord (som *Barnehagetilsyn*) eller å gjenbruke (eller opprette) det mer generiske begrepet *Tilsyn*. 
 
-I enkelte tilfeller er det ikke hensiktsmessig å opprette spesifikke emneord. Eksempel: *Mobbing* kan relateres til både *Arbeidsliv*, *Skolemiljø* og *Barnehage*. Det er ikke hensiktsmessig å bruke begreper som *Skolemobbing* og *Barnehagemobbing*  
+I enkelte tilfeller er det ikke hensiktsmessig å opprette spesifikke emneord. Eksempel: *Mobbing* kan relateres til både *Arbeidsliv*, *Skolemiljø* og *Barnehage*. Det er ikke hensiktsmessig å opprette begreper som *Mobbing i skolen* og *Mobbing i barnehagen*. 
+
+- Spørsmål: Hvordan kan vi vite hvilken kontekst som er riktig når orden *Mobbing* er brukt til å klassifisere noe?
 
 ## Husk samsvar mellom emneord og beskrivelse (definisjon)
 Et emneord kan potensielt brukes i flere kontekster. Du må derfor se til at det er samsvar mellom selve begrepet og den tilhørende beskrivelsen. Eksempel: *Tilsyn* kan ikke defineres som *Kommunen fører tilsyn med private og kommunale barnehager* ettersom denne beskrivelsen ekskluderer andre typer tilsyn. Her må enten selve ordet kontekstualiseres (*Barnehagetilsyn*) eller beskrivelsen må gjøres allmenn.    
