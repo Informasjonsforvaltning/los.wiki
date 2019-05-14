@@ -17,3 +17,6 @@ Et emneord kan potensielt brukes i flere kontekster. Du må derfor se til at det
 
 ## Bruk klarspråk
 
+## Opprett "issues" for alle endringer
+Alle typer endringer ("commits") skal relateres til en Github Issue. Tildel oppgaver til deg selv mens du jobber med en oppgave. 
+
